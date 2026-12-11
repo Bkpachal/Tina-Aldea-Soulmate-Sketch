@@ -1,0 +1,29 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/go/order",
+      "destination": "https://78c38rr282bx8-0duhbm3zfua2.hop.clickbank.net/?&tid=social",
+      "permanent": false
+    },
+    {
+      "source": "/order",
+      "destination": "https://78c38rr282bx8-0duhbm3zfua2.hop.clickbank.net/?&tid=social",
+      "permanent": false
+    },
+    {
+      "source": "/order.html",
+      "destination": "https://78c38rr282bx8-0duhbm3zfua2.hop.clickbank.net/?&tid=social",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "index, follow" }
+      ]
+    }
+  ]
+}
